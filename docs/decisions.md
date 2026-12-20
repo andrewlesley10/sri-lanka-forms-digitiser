@@ -19,3 +19,26 @@ These follow from the constraints in the [problem brief](problem-brief.md) and a
 - Everything runs offline in Docker. No data leaves the machine.
 - All data in the repository is synthetic.
 - A clerk reviews every record before it is saved.
+
+## 20 December 2026: first OCR check on clean text
+
+Before generating any data, Tesseract 5.5.6 was run on clean single lines (black on white, no photo effects) in each of the six fonts, ten made-up people per font. The script is `scripts/ocr_smoke_test.py`. This is a first look on easy input, not an accuracy result.
+
+Exact matches out of 10:
+
+| Font | Script | Name | Address | NIC | Date of birth |
+| --- | --- | --- | --- | --- | --- |
+| Noto Sans Sinhala | Sinhala, print | 10 | 10 | 10 | 10 |
+| Abhaya Libre | Sinhala, print | 9 | 9 | 10 | 10 |
+| Noto Sans | English, print | 10 | 10 | 10 | 10 |
+| Caveat | English, handwriting style | 4 | 6 | 1 | 6 |
+| Kalam | English, handwriting style | 10 | 6 | 4 | 6 |
+| Patrick Hand | English, handwriting style | 10 | 4 | 1 | 9 |
+
+The Sinhala rows ignore invisible joining characters; see the second point below.
+
+What this shows:
+
+- **Tesseract reads clean printed Sinhala well.** The Sinhala language pack is good enough to carry on with.
+- **Tesseract adds an invisible character to Sinhala text.** It inserts a zero-width non-joiner after some letters. The text looks identical but is not equal when compared, which made half the Sinhala names look wrong at first. The pipeline must strip these before comparing or saving.
+- **Digits in handwriting-style fonts are the weak point.** The NIC number was read correctly in only 1 to 4 of 10 tries, even with reading limited to digits, V and X. House numbers in addresses showed the same trouble, with 7 read as t, 5 as S and 1 as I. The NIC is the field that matters most, so this is the main thing to test on 24 December: per-field settings, the NIC validation rules as a safety net, and a deep-learning engine as the alternative.
