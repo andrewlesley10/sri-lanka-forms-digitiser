@@ -1,5 +1,6 @@
 # Personal planning notes, kept out of the public repo
 roadmap.md
+plan/
 
 # macOS
 .DS_Store
@@ -7,6 +8,7 @@ roadmap.md
 # Python
 __pycache__/
 *.py[cod]
+*.egg-info/
 .venv/
 venv/
 .pytest_cache/
@@ -15,3 +17,7 @@ venv/
 # Secrets and local settings
 .env
 .env.*
+
+data/*
+!data/sample/
+
