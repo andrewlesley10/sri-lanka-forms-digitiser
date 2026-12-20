@@ -21,3 +21,6 @@ venv/
 data/*
 !data/sample/
 
+
+# Debug output
+assets/template/debug_boxes.png

@@ -1,0 +1,146 @@
+{
+  "form": "character_certificate_request",
+  "dpi": 200,
+  "page": {
+    "width": 1654,
+    "height": 2339
+  },
+  "box_format": "x, y, width, height in pixels from the top-left corner",
+  "fields": {
+    "full_name": {
+      "type": "text",
+      "label": {
+        "en": "Full name",
+        "si": "සම්පූර්ණ නම"
+      },
+      "box": [
+        120,
+        375,
+        1414,
+        110
+      ]
+    },
+    "nic": {
+      "type": "digits",
+      "label": {
+        "en": "NIC number",
+        "si": "ජාතික හැඳුනුම්පත් අංකය"
+      },
+      "box": [
+        120,
+        595,
+        660,
+        110
+      ]
+    },
+    "date_of_birth": {
+      "type": "date",
+      "label": {
+        "en": "Date of birth",
+        "si": "උපන් දිනය"
+      },
+      "hint": "DD/MM/YYYY",
+      "box": [
+        874,
+        595,
+        660,
+        110
+      ]
+    },
+    "address": {
+      "type": "text",
+      "lines": 2,
+      "label": {
+        "en": "Address",
+        "si": "ලිපිනය"
+      },
+      "box": [
+        120,
+        815,
+        1414,
+        220
+      ]
+    },
+    "request_type": {
+      "type": "tick_boxes",
+      "label": {
+        "en": "Purpose of request (tick one)",
+        "si": "ඉල්ලීමේ අරමුණ"
+      },
+      "box": [
+        120,
+        1145,
+        1414,
+        190
+      ],
+      "options": [
+        {
+          "value": "employment",
+          "label": {
+            "en": "Employment",
+            "si": "රැකියාව"
+          },
+          "box": [
+            150,
+            1170,
+            56,
+            56
+          ]
+        },
+        {
+          "value": "education",
+          "label": {
+            "en": "Education",
+            "si": "අධ්‍යාපනය"
+          },
+          "box": [
+            874,
+            1170,
+            56,
+            56
+          ]
+        },
+        {
+          "value": "banking",
+          "label": {
+            "en": "Banking",
+            "si": "බැංකු කටයුතු"
+          },
+          "box": [
+            150,
+            1255,
+            56,
+            56
+          ]
+        },
+        {
+          "value": "other",
+          "label": {
+            "en": "Other",
+            "si": "වෙනත්"
+          },
+          "box": [
+            874,
+            1255,
+            56,
+            56
+          ]
+        }
+      ]
+    },
+    "date": {
+      "type": "date",
+      "label": {
+        "en": "Date",
+        "si": "දිනය"
+      },
+      "hint": "DD/MM/YYYY",
+      "box": [
+        120,
+        1445,
+        660,
+        110
+      ]
+    }
+  }
+}
