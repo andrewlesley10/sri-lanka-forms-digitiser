@@ -6,7 +6,7 @@ dependencies = ["pillow", "opencv-python-headless", "numpy", "pytesseract", "rap
 
 [project.optional-dependencies]
 dev = ["pytest"]
-app = ["streamlit", "pandas"]
+app = ["streamlit>=1.50", "pandas"]
 
 [build-system]
 requires = ["setuptools>=68"]

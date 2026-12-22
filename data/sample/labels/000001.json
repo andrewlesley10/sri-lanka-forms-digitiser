@@ -1,0 +1,42 @@
+{
+  "full_name": "ලහිරු ද සිල්වා",
+  "nic": "752193106V",
+  "date_of_birth": "06/08/1975",
+  "address": "175/7, හරස් පාර, කුරුණෑගල",
+  "request_type": "banking",
+  "date": "10/01/2026",
+  "language": "si",
+  "font": "Abhaya Libre",
+  "ink": "black",
+  "mark": "tick",
+  "effects": {
+    "desk_background": 0.088,
+    "tilt": 0.753,
+    "low_light": 0.508,
+    "jpeg": 0.417
+  },
+  "page_corners": [
+    [
+      129.0,
+      197.6
+    ],
+    [
+      1877.7,
+      172.9
+    ],
+    [
+      1869.5,
+      2557.4
+    ],
+    [
+      156.3,
+      2583.9
+    ]
+  ],
+  "image_size": [
+    2043,
+    2785
+  ],
+  "id": "000001",
+  "seed": 42
+}

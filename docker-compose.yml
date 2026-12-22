@@ -1,0 +1,10 @@
+services:
+  app:
+    build: .
+    image: sri-lanka-forms-digitiser:local
+    ports:
+      - "127.0.0.1:8501:8501"
+    volumes:
+      - digitiser-data:/data
+volumes:
+  digitiser-data:

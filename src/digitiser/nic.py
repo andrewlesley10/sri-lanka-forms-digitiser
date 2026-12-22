@@ -23,8 +23,8 @@ import re
 from dataclasses import dataclass
 from datetime import date, timedelta
 
-OLD_PATTERN = re.compile(r"^(\d{2})(\d{3})\d{4}([VX])$")
-NEW_PATTERN = re.compile(r"^(\d{4})(\d{3})\d{5}$")
+OLD_PATTERN = re.compile(r"^([0-9]{2})([0-9]{3})[0-9]{4}([VX])$")
+NEW_PATTERN = re.compile(r"^([0-9]{4})([0-9]{3})[0-9]{5}$")
 
 FEMALE_OFFSET = 500
 # Any leap year works as the reference for counting days.
@@ -96,6 +96,9 @@ def parse_nic(text):
             raise NicError("NIC must be 9 digits followed by V or X, or 12 digits")
         nic_format = "new"
         birth_year = int(match.group(1))
+
+    if not birth_year:
+        raise NicError("NIC contains an invalid birth year")
 
     day = int(match.group(2))
     sex = "male"

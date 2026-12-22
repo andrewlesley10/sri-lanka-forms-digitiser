@@ -20,6 +20,12 @@ venv/
 
 data/*
 !data/sample/
+!data/synthetic/
+data/synthetic/*
+!data/synthetic/manifest.csv
+storage/
+reports/*/
+build/
 
 
 # Debug output

@@ -1,0 +1,17 @@
+[browser]
+gatherUsageStats = false
+
+[server]
+maxUploadSize = 25
+headless = true
+address = "127.0.0.1"
+
+[client]
+toolbarMode = "minimal"
+
+[theme]
+base = "light"
+primaryColor = "#006957"
+backgroundColor = "#FAFBFA"
+secondaryBackgroundColor = "#EDF2F0"
+textColor = "#173633"

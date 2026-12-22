@@ -1,0 +1,45 @@
+{
+  "full_name": "සුනිල් මලිත් ඒකනායක",
+  "nic": "741862066V",
+  "date_of_birth": "04/07/1974",
+  "address": "24/4, ඇළ පාර, හෝමාගම",
+  "request_type": "banking",
+  "date": "25/01/2026",
+  "language": "si",
+  "font": "Noto Sans Sinhala",
+  "ink": "black",
+  "mark": "tick",
+  "effects": {
+    "crease": 0.407,
+    "desk_background": 0.511,
+    "tilt": 0.801,
+    "shadow": 0.798,
+    "blur": 0.309,
+    "noise": 0.738,
+    "jpeg": 0.582
+  },
+  "page_corners": [
+    [
+      277.8,
+      149.8
+    ],
+    [
+      2037.2,
+      147.8
+    ],
+    [
+      1981.8,
+      2641.7
+    ],
+    [
+      241.3,
+      2663.6
+    ]
+  ],
+  "image_size": [
+    2328,
+    2957
+  ],
+  "id": "000005",
+  "seed": 42
+}

@@ -1,0 +1,8 @@
+*
+!pyproject.toml
+!src/
+!assets/
+!.streamlit/
+**/__pycache__
+**/*.egg-info
+.streamlit/secrets.toml
